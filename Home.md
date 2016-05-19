@@ -11,7 +11,8 @@ You can look for and remove the Node package by executing these commands in a te
 Applications → Accessories → Terminal
 
 Run this command and if it says install in the right column, Node is on your system:
-     $ dpkg --get-selections | grep node
+     
+$ dpkg --get-selections | grep node
      ax25-node                                       install
      node                                            install
 If you found the old Node package installed, run this command to completely remove it:
@@ -20,16 +21,26 @@ sudo apt-get remove --purge node
 Go to the official Node.js download page and download either the 32-bit or 64-bit Linux binary file, depending on your system type.
 
 You can determine the CPU architecture of your server with these commands:_****_
-    $ getconf LONG_BIT
+  
+  * $ getconf LONG_BIT
     64
     $ uname -p
 x86_64
+
 You can download the file from the browser or from the console. The latter is shown below (Note: the specific Node.js version might be different for you):
-    $sudo wget https://nodejs.org/dist/v4.4.4/node-v4.4.4-linux-x64.tar.xz
+  
+  $sudo wget https://nodejs.org/dist/v4.4.4/node-v4.4.4-linux-x64.tar.xz
+
 To make sure you can unpack the file, install xz-utils:
-sudo apt-get install xz-utils
+
+$sudo apt-get install xz-utils
+
 Next, execute the following command to install the Node.js binary package in /usr/local/:
-    $ sudo tar -C /usr/local --strip-components 1 -xJf node-v4.4.4-linux.x64.tar.xz
+    
+$ sudo tar -C /usr/local --strip-components 1 -xJf node-v4.4.4-linux.x64.tar.xz
+
 You should now have both Node.js and npm installed in /usr/local/bin. You can check this with:
-    $_ls -l /usr/local/bin/node_
-    $_ls -l /usr/local/bin/npm_
+    
+$_ls -l /usr/local/bin/node_
+
+$_ls -l /usr/local/bin/npm_
