@@ -20,7 +20,7 @@ $ dpkg --get-selections | grep node
 
 If you found the old Node package installed, run this command to completely remove it:
 
-sudo apt-get remove --purge node
+$sudo apt-get remove --purge node
 
 ## Install Node.js with Standard Binary Packages
 Go to the official Node.js download page and download either the 32-bit or 64-bit Linux binary file, depending on your system type.
@@ -31,7 +31,7 @@ You can determine the CPU architecture of your server with these commands:_****_
 
     64
    
- $ uname -p
+ * $ uname -p
 
 x86_64
 
