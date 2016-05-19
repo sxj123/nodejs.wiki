@@ -24,7 +24,8 @@ You can determine the CPU architecture of your server with these commands:_****_
   
   * $ getconf LONG_BIT
     64
-    $ uname -p
+   
+ $ uname -p
 x86_64
 
 You can download the file from the browser or from the console. The latter is shown below (Note: the specific Node.js version might be different for you):
