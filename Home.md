@@ -13,19 +13,26 @@ Applications → Accessories → Terminal
 Run this command and if it says install in the right column, Node is on your system:
      
 $ dpkg --get-selections | grep node
-     ax25-node                                       install
-     node                                            install
+    
+ ax25-node                                       install
+
+ node                                            install
+
 If you found the old Node package installed, run this command to completely remove it:
+
 sudo apt-get remove --purge node
+
 ## Install Node.js with Standard Binary Packages
 Go to the official Node.js download page and download either the 32-bit or 64-bit Linux binary file, depending on your system type.
 
 You can determine the CPU architecture of your server with these commands:_****_
   
   * $ getconf LONG_BIT
+
     64
    
  $ uname -p
+
 x86_64
 
 You can download the file from the browser or from the console. The latter is shown below (Note: the specific Node.js version might be different for you):
